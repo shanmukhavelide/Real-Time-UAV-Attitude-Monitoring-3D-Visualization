@@ -1,0 +1,23 @@
+# Large presentation files
+*.pptx
+~$*
+
+# Legacy folder (kept untracked while locked by PDF viewer)
+Files/
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# MATLAB autosave and compiled artifacts
+*.asv
+*.mex*
+*.slxc
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
